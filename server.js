@@ -4,10 +4,10 @@ require('dotenv').config();
 // Importar o Express, responsavel pelo servidor HTTP
 const express = require('express');
 
-// Importa o CORS para permitir requisicoes do Front-End em outras origens.
+// Importa o CORS para permitir requisicoes do Front-End em outras origens
 const cors = require('cors');
 
-// Importa as rotas de produtos.
+// Importa as rotas de produtos
 const produtoRoutes = require('./routes/produtoRoutes.js');
 const usuarioRoutes = require('./routes/usuarioRoutes.js');
 
