@@ -1,4 +1,4 @@
-console.log('DATABASE.JS FOI CARREGADO');
+console.log('DATABASE.JS CARREGAAA');
 const mysql = require('mysql2/promise');
 const path = require('path');
 const dotenv = require('dotenv');
