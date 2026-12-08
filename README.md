@@ -53,5 +53,8 @@ Entre as funcionalidades desenvolvidas estão:
 <img width="946" height="431" alt="image" src="https://github.com/user-attachments/assets/05c13d0d-0ab7-4703-b3ba-8a6fa6fae940" />
 <img width="953" height="422" alt="image" src="https://github.com/user-attachments/assets/d1fb7512-6e3a-460a-b567-afe6a7ec39c3" />
 <img width="956" height="451" alt="image" src="https://github.com/user-attachments/assets/f4f89da0-a7bb-4bbc-b775-f63515db4513" />
+<img width="951" height="440" alt="image" src="https://github.com/user-attachments/assets/8e155c51-3d8b-4e1a-9ea2-f4d4188d4a1c" />
+<img width="928" height="446" alt="image" src="https://github.com/user-attachments/assets/d716235f-dbaa-4df4-b8ab-1bbc744331bb" />
+
 
 
