@@ -7,7 +7,6 @@ const router = express.Router()
 //Importar o controller que executara cada operação
 const ProdutoController = require('../controllers/produtoController')
 
-//Associa cada metodo HTTP a sua funcao no controller
 //GET, GET, POST,PUT,DELETE
 router.get('/', ProdutoController.listar);
 router.get('/:id', ProdutoController.buscarPorID);
@@ -15,5 +14,5 @@ router.post('/', ProdutoController.criar);
 router.put('/:id', ProdutoController.atualizar);
 router.delete('/:id', ProdutoController.excluir);
 
-//Exportar as rotas para serem utilizadas pelo servidor principal.
+//Exportar as rotas para o server principal
 module.exports = router

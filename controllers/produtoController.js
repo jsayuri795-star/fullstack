@@ -1,7 +1,6 @@
-//Importar o MODEL, responsavel por conversar com nosso banco de dados!
 const ProdutoModel = require('../models/produtoModel')
 
-//Agrupa as funções que atendem as requisicoes HTTP.
+//funcoess do https
 const ProdutoController = {
     // GET / api / Produtos - lista todos os produtos;
     async listar(req, res) {
@@ -14,7 +13,7 @@ const ProdutoController = {
         }
     },
 
-    //GET / API / Produtos /:id - consulta um produto em especifico.
+    //GET / API / Produtos
     async buscarPorID(req, res){
         try{
             const id = Number(req.params.id); //converter o parametro da URL em numero;
@@ -34,7 +33,7 @@ const ProdutoController = {
         }
     },
 
-    //POST / API /Produtos - Cadastra um novo produto
+    //POST / API /Produtos
     async criar(req, res){
         try{
             const { nome, descricao, preco } = req.body; //Le os dados enviados pelo FRONT-END
@@ -77,7 +76,7 @@ const ProdutoController = {
                     return res.status(400).json({mensagem: 'Nome e/ou preço inválido'})
             }
 
-            //Validar se o produto existe
+            //Verrr se o produto existe
             const produtoExiste = await ProdutoModel.buscarPorID(id);
 
             if(!produtoExiste) { 
@@ -118,5 +117,5 @@ const ProdutoController = {
         }
     }
 }
-//Exportar as funções utilizadas pela rota
+//Exportar as funções da rota
 module.exports = ProdutoController

@@ -3,13 +3,13 @@ const mysql = require('mysql2/promise');
 const path = require('path');
 const dotenv = require('dotenv');
 
-// Localiza explicitamente o .env na raiz do projeto
+// Localiza o env
 const resultado = dotenv.config({
     path: path.resolve(__dirname, '../.env'),
     override: true
 });
 
-// Diagnóstico
+// tentando carregar as var do .env no terminal
 console.log('Arquivo .env:', resultado.error ? 'ERRO AO CARREGAR' : 'CARREGADO');
 console.log('DB_HOST:', JSON.stringify(process.env.DB_HOST));
 console.log('DB_USER:', JSON.stringify(process.env.DB_USER));
